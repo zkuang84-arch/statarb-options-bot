@@ -1,0 +1,41 @@
+# Credentials and sensitive information
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.ppk
+*.pub
+id_rsa*
+id_ed25519*
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Market data cache, local databases, logs, and archives
+market_data_cache/
+*.db
+*.sqlite
+*.log
+*.log.*
+*.pkl
+*.zip
+*.tar.gz
+*.csv
+*.pdf
+
+# Editor / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
